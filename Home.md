@@ -7,8 +7,6 @@
 
 ![Downloads](https://cloud.githubusercontent.com/assets/9834624/11853313/5e2216c8-a40b-11e5-92d8-d525ba50a4eb.png)
 
-![screen shot 2015-12-13 at 6 45 43 pm](https://cloud.githubusercontent.com/assets/9834624/11853316/5e278e3c-a40b-11e5-85fa-eb359e4c83df.png)
-
 ![screen shot 2015-12-13 at 6 46 01 pm](https://cloud.githubusercontent.com/assets/9834624/11853315/5e2590aa-a40b-11e5-8757-2441db8f0b23.png)
 
 ![screen shot 2015-12-13 at 6 46 15 pm](https://cloud.githubusercontent.com/assets/9834624/11853317/5e2a1170-a40b-11e5-86c2-5355e7943045.png)
