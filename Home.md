@@ -3,7 +3,7 @@
 * Click on the proper package for your operating system and architecture, we will be using MAC OSX
 
 ![Vagrant Downloads](https://cloud.githubusercontent.com/assets/9834624/11853310/5e1df64c-a40b-11e5-9d86-a8930e939fd1.png)
-After clicking on [Universal (32 and 64-bit)](https://releases.hashicorp.com/vagrant/1.7.4/vagrant_1.7.4.dmg) Vagrant will begin to download. Once the download is completed, click on it.
+* After clicking on [Universal (32 and 64-bit)](https://releases.hashicorp.com/vagrant/1.7.4/vagrant_1.7.4.dmg) Vagrant will begin to download. Once the download is completed, click on it.
 
 ![Downloads](https://cloud.githubusercontent.com/assets/9834624/11853313/5e2216c8-a40b-11e5-92d8-d525ba50a4eb.png)
 
